@@ -1,0 +1,135 @@
+/* Basic styling for mathematical XHTML document */
+body {
+    font-family: "Times New Roman", serif;
+    line-height: 1.6;
+    margin: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f9f9f9;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3, h4 {
+    color: #333;
+    border-bottom: 2px solid #007acc;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2em;
+    text-align: center;
+    color: #007acc;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+h4 {
+    font-size: 1.1em;
+}
+
+p {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+p.noindent {
+    text-indent: 0;
+}
+
+.abstract_head {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #007acc;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.author {
+    text-align: center;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+figure {
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+}
+
+/* Math image styling */
+img[src*="equation"] {
+    vertical-align: middle;
+    margin: 0 2px;
+    max-height: 1.5em;
+}
+
+/* Fix for red border images */
+img[style*="border: 1px solid red"] {
+    border: 1px solid #007acc !important;
+    background-color: #f0f8ff;
+    padding: 2px;
+    border-radius: 3px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+        font-size: 14px;
+    }
+    
+    section {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 1.5em;
+    }
+    
+    h2 {
+        font-size: 1.3em;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background-color: white;
+        margin: 0;
+        max-width: none;
+    }
+    
+    section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+    
+    figure {
+        page-break-inside: avoid;
+    }
+} 
